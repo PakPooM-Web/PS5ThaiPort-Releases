@@ -55,6 +55,18 @@
       "icon": "assets/covers/PPSA34547_icon.jpg",
       "banner": "assets/covers/PPSA34547_banner.jpg",
       "download_url": "https://github.com/PakPooM-Web/PS5ThaiPort-Releases/releases/download/v1.0/ControlResonant_PPSA34547_TH.zip"
+    },
+    {
+      "name": "Resident Evil 4 Remake [TEST]",
+      "title_id": "PPSA07411",
+      "region": "EUR",
+      "version": "v01.005.000",
+      "size": "~40 MB (TEST)",
+      "note": "[ทดสอบระบบอัปเดตเกมออนไลน์] ดึงปกและแบนเนอร์จากเน็ตอัตโนมัติ (ใช้ลิงก์ Nioh 3 จำลอง)",
+      "steam_appid": 2050650,
+      "icon": "",
+      "banner": "",
+      "download_url": "https://github.com/PakPooM-Web/PS5ThaiPort-Releases/releases/download/v1.0/Nioh3_PPSA32786_TH.zip"
     }
   ]
 }
