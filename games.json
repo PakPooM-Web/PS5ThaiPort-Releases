@@ -55,66 +55,6 @@
       "icon": "assets/covers/PPSA34547_icon.jpg",
       "banner": "assets/covers/PPSA34547_banner.jpg",
       "download_url": "https://github.com/PakPooM-Web/PS5ThaiPort-Releases/releases/download/v1.0/ControlResonant_PPSA34547_TH.zip"
-    },
-    {
-      "name": "Resident Evil 4 Remake [TEST]",
-      "title_id": "PPSA07411",
-      "region": "EUR",
-      "version": "v01.005.000",
-      "size": "~25 MB (TEST)",
-      "note": "[ทดสอบ] ดึงปกและแบนเนอร์จากเน็ตอัตโนมัติ",
-      "steam_appid": 2050650,
-      "icon": "",
-      "banner": "",
-      "download_url": "https://github.com/PakPooM-Web/PS5ThaiPort-Releases/releases/download/v1.0/Mafia3_PPSA36865_TH.zip"
-    },
-    {
-      "name": "Final Fantasy XVI [TEST]",
-      "title_id": "PPSA10664",
-      "region": "ASIA",
-      "version": "v01.003.000",
-      "size": "~45 MB (TEST)",
-      "note": "[ทดสอบ] ดึงปกและแบนเนอร์จากเน็ตอัตโนมัติ",
-      "steam_appid": 2515020,
-      "icon": "",
-      "banner": "",
-      "download_url": "https://github.com/PakPooM-Web/PS5ThaiPort-Releases/releases/download/v1.0/Mafia3_PPSA36865_TH.zip"
-    },
-    {
-      "name": "Hogwarts Legacy [TEST]",
-      "title_id": "PPSA01593",
-      "region": "USA",
-      "version": "v01.000.014",
-      "size": "~60 MB (TEST)",
-      "note": "[ทดสอบ] ดึงปกและแบนเนอร์จากเน็ตอัตโนมัติ",
-      "steam_appid": 990080,
-      "icon": "",
-      "banner": "",
-      "download_url": "https://github.com/PakPooM-Web/PS5ThaiPort-Releases/releases/download/v1.0/Mafia3_PPSA36865_TH.zip"
-    },
-    {
-      "name": "Metaphor: ReFantazio [TEST]",
-      "title_id": "PPSA20800",
-      "region": "ASIA",
-      "version": "v01.004.000",
-      "size": "~38 MB (TEST)",
-      "note": "[ทดสอบ] ดึงปกและแบนเนอร์จากเน็ตอัตโนมัติ",
-      "steam_appid": 2679460,
-      "icon": "",
-      "banner": "",
-      "download_url": "https://github.com/PakPooM-Web/PS5ThaiPort-Releases/releases/download/v1.0/Mafia3_PPSA36865_TH.zip"
-    },
-    {
-      "name": "Silent Hill 2 Remake [TEST]",
-      "title_id": "PPSA08710",
-      "region": "EUR",
-      "version": "v01.006.000",
-      "size": "~30 MB (TEST)",
-      "note": "[ทดสอบ] ดึงปกและแบนเนอร์จากเน็ตอัตโนมัติ",
-      "steam_appid": 2124490,
-      "icon": "",
-      "banner": "",
-      "download_url": "https://github.com/PakPooM-Web/PS5ThaiPort-Releases/releases/download/v1.0/Mafia3_PPSA36865_TH.zip"
     }
   ]
 }
