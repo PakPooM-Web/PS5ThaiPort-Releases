@@ -1,0 +1,60 @@
+{
+  "remote_catalog_url": "https://raw.githubusercontent.com/PakPooM-Web/PS5ThaiPort-Releases/main/games.json",
+  "games": [
+    {
+      "name": "Alan Wake 2 Deluxe Edition",
+      "title_id": "PPSA02572",
+      "region": "EUR",
+      "version": "v01.200.007",
+      "size": "~82 MB",
+      "note": "ตั้งภาษาข้อความในเกมเป็น English (โซนอื่นสามารถลองเปลี่ยนรหัส PPSA ด้านล่างได้)",
+      "icon": "assets/covers/PPSA02572_icon.jpg",
+      "banner": "assets/covers/PPSA02572_banner.jpg",
+      "download_url": "https://github.com/PakPooM-Web/PS5ThaiPort-Releases/releases/download/v1.0/AlanWake2_PPSA02572_TH.zip"
+    },
+    {
+      "name": "Dead Space Remake",
+      "title_id": "PPSA03845",
+      "region": "USA",
+      "version": "v01.000.006",
+      "size": "~84 MB",
+      "note": "ตั้งภาษาเกมเป็น English — แปลครบทั้งเมนู บันทึก ป้ายโฮโลแกรม และซับไตเติล",
+      "icon": "assets/covers/PPSA03845_icon.jpg",
+      "banner": "assets/covers/PPSA03845_banner.jpg",
+      "download_url": "https://github.com/PakPooM-Web/PS5ThaiPort-Releases/releases/download/v1.0/DeadSpace_PPSA03845_TH.zip"
+    },
+    {
+      "name": "Mafia III: Definitive Edition",
+      "title_id": "PPSA36865",
+      "region": "EUR",
+      "version": "v01.002.000",
+      "size": "~13 MB",
+      "note": "ตั้งภาษาเกมเป็น English — ฟอนต์ไทยปรับตัวบาง/ตัวหนาชัดเจนตอนเลือกเมนู",
+      "icon": "assets/covers/PPSA36865_icon.jpg",
+      "banner": "assets/covers/PPSA36865_banner.jpg",
+      "download_url": "https://github.com/PakPooM-Web/PS5ThaiPort-Releases/releases/download/v1.0/Mafia3_PPSA36865_TH.zip"
+    },
+    {
+      "name": "Nioh 3",
+      "title_id": "PPSA32786",
+      "region": "ASIA",
+      "version": "v02.020.000",
+      "size": "~122 MB",
+      "note": "เข้าเกมใช้งานภาษาไทยได้ทันที (รองรับทั้งเมนูญี่ปุ่นและอังกฤษของโซน Asia)",
+      "icon": "assets/covers/PPSA32786_icon.jpg",
+      "banner": "assets/covers/PPSA32786_banner.jpg",
+      "download_url": "https://github.com/PakPooM-Web/PS5ThaiPort-Releases/releases/download/v1.0/Nioh3_PPSA32786_TH.zip"
+    },
+    {
+      "name": "CONTROL Resonant",
+      "title_id": "PPSA34547",
+      "region": "EUR",
+      "version": "v01.000.000",
+      "size": "~51 MB",
+      "note": "เข้าเกมไปที่ Options > Interface > Text Language แล้วเลือก 'ไทย' (ช่องภาษารัสเซียเดิม)",
+      "icon": "assets/covers/PPSA34547_icon.jpg",
+      "banner": "assets/covers/PPSA34547_banner.jpg",
+      "download_url": "https://github.com/PakPooM-Web/PS5ThaiPort-Releases/releases/download/v1.0/ControlResonant_PPSA34547_TH.zip"
+    }
+  ]
+}
